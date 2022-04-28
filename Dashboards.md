@@ -1,1 +1,4 @@
+IBM Cognos Dashboard Embedded (CDE) is an AI-fueled business intelligence service that supports the entire data analytics cycle, from discovery to operationalization. It provides users with data discovery capabilities to visually explore and interact with their data to identify the key insights for improving data driven decisions. Users can perform data discovery and then quickly assemble that information into interactive, visually appealing dashboards; all without the need of formal training.
+
+
 https://eu-de.dataplatform.cloud.ibm.com/dashboards/21881ce2-1bd5-4bd4-bc8e-7bfddc8fa919/view/5e64c616678c75e46dc2d0e407ca2a007c3f2454e4bbd10286847b4908697297a9604198c82d1e598c155160a7b8150dc8
